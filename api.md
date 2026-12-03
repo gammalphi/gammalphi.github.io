@@ -10,7 +10,7 @@ nav_order: 20
 
 # Packages
 
-Codex includes the following OCaml packages:
+Gammalphi includes the following OCaml packages:
 
 {% for p in site.data.packages %}
 {% assign package = p[1] %}

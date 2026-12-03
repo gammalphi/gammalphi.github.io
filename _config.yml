@@ -1,9 +1,9 @@
-title: Codex
+title: Gammalphi
 description: A library to write abstract interpreters in OCaml.
 theme: just-the-docs
 color_scheme: myscheme
 
-url: https://codex.top
+url: https://gammalphi.org
 
 twitter:
   username: lemerre_m

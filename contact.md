@@ -4,7 +4,7 @@ layout: home
 nav_order: 100
 ---
 
-## Working on Codex
+## Working on Gammalphi
 
 We often have *fully-funded* positions for talented and motivated research **interns**, **PhD students**, **postdocs** or **research engineers** that would like to work on the project. Depending on your skills and interests, we can propose you work on a variety of topics, such as (non-exhaustive list):
 - sound static analysis by abstract interpretation (improving the heart of the analysis)
@@ -17,9 +17,9 @@ Please contact us if you would like to join! CEA has as screening process that t
 CEA is part of [Université Paris-Saclay](https://www.universite-paris-saclay.fr/) and is located at the heart of the Plateau de Saclay, just south of Paris, Europe's biggest research and industry cluster. Agencies like [Science Accueil](https://www.science-accueil.org/en/) or [Cité Internationale Universitaire de Paris](https://www.ciup.fr/en/) are available to help foreign candidates find their home and settle here. Most of us live either in the wooden and quiet southern suburbs of Paris or closer to the bustling historical center of the city. Paris is the capital of France, a metropolis of 12.5 million people and one of the most visited travel destinations in the world, in the heart of western Europe.
 
 
-## Using Codex
+## Using Gammalphi
 
-Codex is a tool that has a sound implementation based on a sound
+Gammalphi is a tool that has a sound implementation based on a sound
 theory, and that can already be useful in the following applications:
 
 - Verification of memory safety of C or binary executable programs and
@@ -49,4 +49,4 @@ not handled precisely enough, etc.
 
 ## Contact information
 
-Contact <a href="mailto:{{ 'matthieu.lemerre@cea.fr' | encode_email }}">Matthieu Lemerre</a>, head of the Codex team at CEA.
+Contact <a href="mailto:{{ 'matthieu.lemerre@cea.fr' | encode_email }}">Matthieu Lemerre</a>, head of the Gammalphi team at CEA.

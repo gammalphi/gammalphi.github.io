@@ -14,4 +14,4 @@ The opposite of a modular analysis is a [whole-program
 analysis](/docs/concepts/whole_program_analysis.html), which requires the
 analyzer to have access to the code of the entire program.
 
-Codex allows performing both modular and whole-program analyses.
+Gammalphi allows performing both modular and whole-program analyses.
