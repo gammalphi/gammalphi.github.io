@@ -24,6 +24,42 @@
         - relational abstract domain
         - modular analysis
         - abstract interpretation
+    - title: "AADT: Abstract Abstract Data Types"
+      authors:
+        - name: Julien Simonnet
+        - name: Matthieu Lemerre
+        - name: Mihaela Sighireanu
+      venue: Proceedings of the ACM on Programming Languages (OOPSLA 2026)
+      venue-acronym: OOPSLA
+      doi: 10.1145/3839523
+      bibtex: /assets/publications/bibtex/2026-oopsla-aadt-abstract-abstract-data-types.bib
+      easy-summary: /papers/2026-oopsla-aadt-abstract-abstract-data-types.html
+      pdf: /assets/publications/pdfs/2026-oopsla-aadt-abstract-abstract-data-types.pdf
+      talk-slides: /assets/publications/slides/2026-oopsla-aadt-abstract-abstract-data-types.pdf
+      # talk-video: TODO
+      topics:
+        - abstract data types
+        - open lattices
+        - memory analysis
+        - abstract interpretation
+    - title: "Rocq Bottom: Beyond Soundness with Precise Reasoning about Analysis Precision"
+      authors:
+        - name: Matthieu Lemerre
+      venue: 33rd Static Analysis Symposium
+      venue-acronym: SAS
+      doi: 10.1007/978-3-032-40374-2_3
+      artifact: https://github.com/codex-semantics-library/rocq-bottom
+      bibtex: /assets/publications/bibtex/2026-sas-rocq-bottom.bib
+      easy-summary: /papers/2026-sas-rocq-bottom.html
+      pdf: /assets/publications/pdfs/2026-sas-rocq-bottom.pdf
+      talk-slides: /assets/publications/slides/2026-sas-rocq-bottom.pdf
+      # talk-video: TODO
+      topics:
+        - precision
+        - Galois connections
+        - Rocq
+        - mechanized proofs
+        - abstract interpretation
     - title: A Lattice of Union-Finds
       authors:
         - name: Dorian Lesbre

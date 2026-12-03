@@ -2,7 +2,7 @@
 # All detailed paper info is in _data/publications.yml
 layout: paper
 parent: Publications
-title: "SAS'26"
+title: "SAS'26 (union-find)"
 categories: new publication
 date: 2026-07-21
 nav_order: 2026-07-21
